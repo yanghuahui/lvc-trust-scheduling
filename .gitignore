@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Caches and logs produced by the running scripts
+*.log
+results/e3b/cache/
+results/e3b2/*_cache/
+results/e3b2/*.pkl
+results/e3b2/*.npz
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
