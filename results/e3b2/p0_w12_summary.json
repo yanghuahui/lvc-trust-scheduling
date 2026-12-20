@@ -1,0 +1,450 @@
+{
+  "calib_drift_B0.25": {
+    "static_position__plain": {
+      "fault_rmse_mean": 18.17324582144078
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 11.72698250507473
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 18.439050744112784,
+      "nominal_rmse_mean": 10.772582536337275,
+      "fault_vel_rmse_mean": 1.8845455715235349
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 18.4901004913227,
+      "nominal_rmse_mean": 11.273426774528769,
+      "fault_vel_rmse_mean": 1.9161932086919191
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 10.998695798411608,
+      "nominal_rmse_mean": 2.9643457548366445,
+      "fault_vel_rmse_mean": 1.9070294494831692
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 11.285720015783607,
+      "nominal_rmse_mean": 2.9858087552006025,
+      "fault_vel_rmse_mean": 1.9190752916641352
+    }
+  },
+  "calib_drift_B0.5": {
+    "static_position__plain": {
+      "fault_rmse_mean": 15.79494070631809
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 8.171506176145698
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 14.858926086689504,
+      "nominal_rmse_mean": 7.4505803069349215,
+      "fault_vel_rmse_mean": 1.3993852327452934
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 13.754842424620056,
+      "nominal_rmse_mean": 6.379386411129342,
+      "fault_vel_rmse_mean": 1.3956584316450622
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 7.861756407570667,
+      "nominal_rmse_mean": 2.061306816939201,
+      "fault_vel_rmse_mean": 1.5269299163828565
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 7.404040201795633,
+      "nominal_rmse_mean": 2.108676966794138,
+      "fault_vel_rmse_mean": 1.5274651438599525
+    }
+  },
+  "calib_drift_B0.75": {
+    "static_position__plain": {
+      "fault_rmse_mean": 19.254967347170318
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 7.199723506847891
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 19.69311053958368,
+      "nominal_rmse_mean": 12.315457743431022,
+      "fault_vel_rmse_mean": 1.4790183520526083
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 19.90979815959904,
+      "nominal_rmse_mean": 13.248960995693537,
+      "fault_vel_rmse_mean": 1.529320907637813
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 6.746598713969052,
+      "nominal_rmse_mean": 1.8004769096780133,
+      "fault_vel_rmse_mean": 1.3637475178213723
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 6.720118427221577,
+      "nominal_rmse_mean": 1.7685766291941865,
+      "fault_vel_rmse_mean": 1.372594224716304
+    }
+  },
+  "calib_drift_B1": {
+    "static_position__plain": {
+      "fault_rmse_mean": 17.623767091811068
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 6.991037000994474
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 18.488927551139227,
+      "nominal_rmse_mean": 10.86313127813518,
+      "fault_vel_rmse_mean": 1.4537728904189704
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 18.723333540968405,
+      "nominal_rmse_mean": 11.77219387404051,
+      "fault_vel_rmse_mean": 1.5011047078781798
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 6.987648678187398,
+      "nominal_rmse_mean": 1.562863599291504,
+      "fault_vel_rmse_mean": 1.3041683793120664
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 6.874929877484634,
+      "nominal_rmse_mean": 1.572495488993523,
+      "fault_vel_rmse_mean": 1.3136673870034679
+    }
+  },
+  "outlier_c0_B0.25": {
+    "static_position__plain": {
+      "fault_rmse_mean": 35.548465402122346
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 2.7991536104379615
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 2.7146151962493046,
+      "nominal_rmse_mean": 2.550260507167061,
+      "fault_vel_rmse_mean": 1.7446841121872292
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 2.714728203266118,
+      "nominal_rmse_mean": 2.5531850418454107,
+      "fault_vel_rmse_mean": 1.7425791543665219
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 2.7997609574217197,
+      "nominal_rmse_mean": 2.664308532440313,
+      "fault_vel_rmse_mean": 1.9594183088180366
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 2.7951230042250867,
+      "nominal_rmse_mean": 2.6482934402158964,
+      "fault_vel_rmse_mean": 1.9559692407760647
+    }
+  },
+  "outlier_c0_B0.5": {
+    "static_position__plain": {
+      "fault_rmse_mean": 23.654730456520838
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 2.1221983297207934
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 2.0388748669686727,
+      "nominal_rmse_mean": 1.9207028224785365,
+      "fault_vel_rmse_mean": 1.406165206916945
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 2.048755057721448,
+      "nominal_rmse_mean": 1.9315219732094473,
+      "fault_vel_rmse_mean": 1.4071454411518538
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 2.106397020013975,
+      "nominal_rmse_mean": 2.021421503301292,
+      "fault_vel_rmse_mean": 1.6428348185203105
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 2.1082826983083134,
+      "nominal_rmse_mean": 2.039974975437514,
+      "fault_vel_rmse_mean": 1.643326990993114
+    }
+  },
+  "outlier_c0_B0.75": {
+    "static_position__plain": {
+      "fault_rmse_mean": 19.75265667437659
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 1.7196638497542107
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 1.7125830457696143,
+      "nominal_rmse_mean": 1.589769000531709,
+      "fault_vel_rmse_mean": 1.3348147098870755
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 1.7151384555031228,
+      "nominal_rmse_mean": 1.5968872642892218,
+      "fault_vel_rmse_mean": 1.335756562893744
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 1.7232967507195713,
+      "nominal_rmse_mean": 1.7593278857972863,
+      "fault_vel_rmse_mean": 1.4627622934481557
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 1.73750805049146,
+      "nominal_rmse_mean": 1.7790086618614898,
+      "fault_vel_rmse_mean": 1.4537731462953742
+    }
+  },
+  "outlier_c0_B1": {
+    "static_position__plain": {
+      "fault_rmse_mean": 16.489972372184994
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 1.5988770812248796
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 1.5431622660953273,
+      "nominal_rmse_mean": 1.3996427366675461,
+      "fault_vel_rmse_mean": 1.2785319941179454
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 1.550602277407686,
+      "nominal_rmse_mean": 1.4014385917686931,
+      "fault_vel_rmse_mean": 1.2785088657595824
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 1.590092164290652,
+      "nominal_rmse_mean": 1.5916365295544237,
+      "fault_vel_rmse_mean": 1.3806347241638286
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 1.600381621225818,
+      "nominal_rmse_mean": 1.5712089136081082,
+      "fault_vel_rmse_mean": 1.3926499269938195
+    }
+  },
+  "burst_loss_C0_B0.25": {
+    "static_position__plain": {
+      "fault_rmse_mean": 3.2788528005523903
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 2.8743294148493383
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 3.2801442465619646,
+      "nominal_rmse_mean": 2.6267546381969327,
+      "fault_vel_rmse_mean": 2.1359651567468587
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 3.2800594000776675,
+      "nominal_rmse_mean": 2.6310084534851503,
+      "fault_vel_rmse_mean": 2.136734482377708
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 2.875277077946853,
+      "nominal_rmse_mean": 2.6861360146247018,
+      "fault_vel_rmse_mean": 2.061936434665856
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 2.891448219172352,
+      "nominal_rmse_mean": 2.685897518720319,
+      "fault_vel_rmse_mean": 2.0679372973509462
+    }
+  },
+  "burst_loss_C0_B0.5": {
+    "static_position__plain": {
+      "fault_rmse_mean": 2.5398411032228254
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 2.2948892084650163
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 2.5345859344145327,
+      "nominal_rmse_mean": 1.9856446222313848,
+      "fault_vel_rmse_mean": 1.7867320674360614
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 2.540354951711959,
+      "nominal_rmse_mean": 1.996157947042192,
+      "fault_vel_rmse_mean": 1.7900444443556967
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 2.2957155159726184,
+      "nominal_rmse_mean": 2.0590809032392707,
+      "fault_vel_rmse_mean": 1.860254778399419
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 2.2991990581369692,
+      "nominal_rmse_mean": 2.037147417034853,
+      "fault_vel_rmse_mean": 1.8634067720512717
+    }
+  },
+  "burst_loss_C0_B0.75": {
+    "static_position__plain": {
+      "fault_rmse_mean": 2.1419842195581467
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 1.9323448945021031
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 2.1414313632707067,
+      "nominal_rmse_mean": 1.6018132869321788,
+      "fault_vel_rmse_mean": 1.7206418364916645
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 2.142850060019618,
+      "nominal_rmse_mean": 1.6090537149935042,
+      "fault_vel_rmse_mean": 1.7227410644947305
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 1.9331572276354922,
+      "nominal_rmse_mean": 1.7767955384256293,
+      "fault_vel_rmse_mean": 1.7167437008886481
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 1.9461914693689817,
+      "nominal_rmse_mean": 1.7785468215025038,
+      "fault_vel_rmse_mean": 1.718820664992315
+    }
+  },
+  "burst_loss_C0_B1": {
+    "static_position__plain": {
+      "fault_rmse_mean": 1.8272282170246712
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 1.732826178902005
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 1.8269949596671995,
+      "nominal_rmse_mean": 1.409770020820422,
+      "fault_vel_rmse_mean": 1.580578671355013
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 1.8347825309573835,
+      "nominal_rmse_mean": 1.4097671799379814,
+      "fault_vel_rmse_mean": 1.5815621713063412
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 1.7299584812710145,
+      "nominal_rmse_mean": 1.6025824905635635,
+      "fault_vel_rmse_mean": 1.6225791514949055
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 1.735891151154748,
+      "nominal_rmse_mean": 1.5837537014771412,
+      "fault_vel_rmse_mean": 1.6276754516203435
+    }
+  },
+  "mixed_B0.25": {
+    "static_position__plain": {
+      "fault_rmse_mean": 38.80037602917301
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 18.5905011374262
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 24.66201208999582,
+      "nominal_rmse_mean": 13.65163799464327,
+      "fault_vel_rmse_mean": 3.0989243920935556
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 24.92149104051233,
+      "nominal_rmse_mean": 14.589820458463905,
+      "fault_vel_rmse_mean": 3.125624386514194
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 19.859642827159515,
+      "nominal_rmse_mean": 9.801957387016005,
+      "fault_vel_rmse_mean": 2.885476685322319
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 20.849986457183824,
+      "nominal_rmse_mean": 10.430341601060983,
+      "fault_vel_rmse_mean": 2.93337300909251
+    }
+  },
+  "mixed_B0.5": {
+    "static_position__plain": {
+      "fault_rmse_mean": 32.36711156966701
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 14.834726646153815
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 23.395427716337807,
+      "nominal_rmse_mean": 13.270450394665477,
+      "fault_vel_rmse_mean": 2.692826624289908
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 23.83297137675613,
+      "nominal_rmse_mean": 14.346409727592464,
+      "fault_vel_rmse_mean": 2.757120602009644
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 14.953832226431965,
+      "nominal_rmse_mean": 5.003151892219808,
+      "fault_vel_rmse_mean": 2.3461315471250854
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 15.00856820422124,
+      "nominal_rmse_mean": 5.214692448082353,
+      "fault_vel_rmse_mean": 2.4206958856579446
+    }
+  },
+  "mixed_B0.75": {
+    "static_position__plain": {
+      "fault_rmse_mean": 30.125934086149226
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 13.000270508290848
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 25.70755808232952,
+      "nominal_rmse_mean": 14.716954789353327,
+      "fault_vel_rmse_mean": 3.0947683510475694
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 25.94063915307844,
+      "nominal_rmse_mean": 15.744620189376292,
+      "fault_vel_rmse_mean": 3.154251884181322
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 12.318359031468566,
+      "nominal_rmse_mean": 3.350216575838856,
+      "fault_vel_rmse_mean": 2.0694645089209223
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 12.169982066316233,
+      "nominal_rmse_mean": 3.472441705107071,
+      "fault_vel_rmse_mean": 2.1004171957779283
+    }
+  },
+  "mixed_B1": {
+    "static_position__plain": {
+      "fault_rmse_mean": 25.147679934882053
+    },
+    "d2_adapt_trust_pos__plain": {
+      "fault_rmse_mean": 12.211762266002113
+    },
+    "static_position__huber": {
+      "fault_rmse_mean": 23.71191561580491,
+      "nominal_rmse_mean": 13.362021655118117,
+      "fault_vel_rmse_mean": 2.8039127977524974
+    },
+    "static_position__adaptive": {
+      "fault_rmse_mean": 24.29294180114254,
+      "nominal_rmse_mean": 14.466105564083467,
+      "fault_vel_rmse_mean": 2.919029134999757
+    },
+    "d2_adapt_trust_pos__huber": {
+      "fault_rmse_mean": 11.25724392717596,
+      "nominal_rmse_mean": 2.727307534716602,
+      "fault_vel_rmse_mean": 1.8793896283981621
+    },
+    "d2_adapt_trust_pos__adaptive": {
+      "fault_rmse_mean": 11.362190615631286,
+      "nominal_rmse_mean": 2.764845604290267,
+      "fault_vel_rmse_mean": 1.91579980769324
+    }
+  }
+}

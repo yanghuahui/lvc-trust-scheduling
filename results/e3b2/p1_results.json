@@ -1,0 +1,108 @@
+{
+  "B": 0.5,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "v3_j2_mismatch": {
+    "j2_mixed": {
+      "static": 31.259440232229487,
+      "policy": 14.447642666542993,
+      "imp": 50.46610357845473
+    }
+  },
+  "v3_Q_scale": {
+    "0.25": {
+      "mixed": {
+        "static": 28.754964797032557,
+        "policy": 15.713262082154552,
+        "imp": 42.66535996344448
+      }
+    },
+    "4.0": {
+      "mixed": {
+        "static": 31.836902582616382,
+        "policy": 15.641964505150364,
+        "imp": 46.85858138763864
+      }
+    }
+  },
+  "v4_taxonomy": {
+    "drift_V0": {
+      "drift_V0": {
+        "static": 2.3757745229955898,
+        "policy": 1.9971541770902665,
+        "imp": 15.631655556032385
+      }
+    },
+    "drift_C0": {
+      "drift_C0": {
+        "static": 18.43572775320984,
+        "policy": 3.851753577027484,
+        "imp": 79.11677534347766
+      }
+    },
+    "drift_L0_V0": {
+      "drift_L0_V0": {
+        "static": 17.06932036497068,
+        "policy": 25.987449936770002,
+        "imp": -52.334166392991406
+      }
+    },
+    "intermittent_L0": {
+      "intermittent_L0": {
+        "static": 10.06375672293579,
+        "policy": 5.830314698079927,
+        "imp": 42.20732675853391
+      }
+    }
+  },
+  "c2_trust_recovery": {
+    "0.5": {
+      "n_detect": 5,
+      "mean_delay": 291.6,
+      "mean_recovery_ticks": null,
+      "frac_recovered": 0.0
+    },
+    "1.0": {
+      "n_detect": 5,
+      "mean_delay": 154.2,
+      "mean_recovery_ticks": null,
+      "frac_recovered": 0.0
+    }
+  },
+  "c1_timing_s": {
+    "local_innovations": 0.16880559921264648,
+    "static": 0.08807706832885742,
+    "causal_cov": 0.09735441207885742,
+    "trust": 0.27924680709838867,
+    "ratio_trust_over_static": 3.170482537585742
+  },
+  "c2_trust_recovery_fixed": {
+    "0.5": {
+      "nom_trust_median": 0.7614798928651676,
+      "recovery_ticks": [
+        93,
+        139,
+        74,
+        134,
+        88
+      ],
+      "mean": 105.6
+    },
+    "1.0": {
+      "nom_trust_median": 0.7614798928651676,
+      "recovery_ticks": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "mean": null
+    }
+  }
+}

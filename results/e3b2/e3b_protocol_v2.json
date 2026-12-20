@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-18",
+  "name": "E3b2 protocol v2 (pre-registration of the remaining P2 confirm)",
+  "status": "written; NOT used yet (all P0/P1/P2 experiments so far are development-set only)",
+  "dev_seeds": [42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61],
+  "used_confirm_blocks": {
+    "E1": [1001, 1040],
+    "E3a_E3b": [2001, 2040]
+  },
+  "reserved_confirm_seeds": [3001, 3040],
+  "primary_metric": "paired per-seed percent improvement of fault-segment position RMSE vs static_position (3D two-body, 6D direct state report)",
+  "gate": {
+    "improvement_pct_min": 8.0,
+    "bootstrap_ci_lower_gt": 0.0,
+    "nominal_improvement_pct_min": -5.0
+  },
+  "multiplicity": "Holm correction over the 16 scenario x budget primary cells",
+  "planned_v2_confirm_family": [
+    "d2_adapt_trust_pos on mixed, calib_drift, outlier_c0, burst_loss_C0 (4 scenarios x 4 budgets)",
+    "random_source and d2_adapt/robust baselines as comparators",
+    "additional external baselines (logdet_gain_pos, event_token_chi6) if they are kept as comparators",
+    "robust receiver 2x2 (Huber/Adaptive-R) on the primary mixed scenario"
+  ],
+  "notes": [
+    "The P0/P1/P2 results reported so far use dev seeds only; no new confirm block has been consumed.",
+    "If a v2 claim is to be confirmed, the whole family above is evaluated on 3001-3040 exactly once and Holm-corrected.",
+    "Negative findings (trust fails under nonlinear radar observations; trust fails under two-source simultaneous drift) are NOT candidates for confirmation; they are reported as limitations/diagnostics."
+  ]
+}

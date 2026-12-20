@@ -1,0 +1,165 @@
+{
+  "note": "dev seeds 42-61, B=0.50; fixed gate = chi2_6(0.95); adaptive/huber receivers as in robust baselines",
+  "by_scenario": {
+    "calib_drift_rot": {
+      "lst_trust_min__adaptiveR_adaptivegate": {
+        "mean": 61.80553796208098,
+        "n": 20,
+        "min": 0.6639388344132802,
+        "neg": 0.0
+      },
+      "lst_trust_min__adaptiveR_fixedgate": {
+        "mean": 61.667797760047776,
+        "n": 20,
+        "min": 6.814263157117995,
+        "neg": 0.0
+      },
+      "lst_trust_min__huberR_adaptivegate": {
+        "mean": 61.80859427466902,
+        "n": 20,
+        "min": -0.5958471945884058,
+        "neg": 0.05
+      },
+      "lst_trust_min__plain_adaptivegate": {
+        "mean": 61.3721170117984,
+        "n": 20,
+        "min": -0.5958471945884058,
+        "neg": 0.05
+      },
+      "lst_trust_min__plain_fixedgate": {
+        "mean": 61.086331779439114,
+        "n": 20,
+        "min": 0.6148047950442437,
+        "neg": 0.0
+      },
+      "static_position": {
+        "mean": 0.0,
+        "n": 20,
+        "min": 0.0,
+        "neg": 0.0
+      }
+    },
+    "outlier_c0_rot": {
+      "lst_trust_min__adaptiveR_adaptivegate": {
+        "mean": 66.11245938531746,
+        "n": 20,
+        "min": 19.15651839260464,
+        "neg": 0.0
+      },
+      "lst_trust_min__adaptiveR_fixedgate": {
+        "mean": 66.15405526862973,
+        "n": 20,
+        "min": 16.016348459489315,
+        "neg": 0.0
+      },
+      "lst_trust_min__huberR_adaptivegate": {
+        "mean": 66.45010560070143,
+        "n": 20,
+        "min": 19.55473469095641,
+        "neg": 0.0
+      },
+      "lst_trust_min__plain_adaptivegate": {
+        "mean": 66.45228389974406,
+        "n": 20,
+        "min": 19.55473469095641,
+        "neg": 0.0
+      },
+      "lst_trust_min__plain_fixedgate": {
+        "mean": 66.462236815029,
+        "n": 20,
+        "min": 15.903754661873082,
+        "neg": 0.0
+      },
+      "static_position": {
+        "mean": 0.0,
+        "n": 20,
+        "min": 0.0,
+        "neg": 0.0
+      }
+    },
+    "burst_loss_C0_rot": {
+      "lst_trust_min__adaptiveR_adaptivegate": {
+        "mean": 9.36797335626985,
+        "n": 20,
+        "min": -32.83556664769844,
+        "neg": 0.2
+      },
+      "lst_trust_min__adaptiveR_fixedgate": {
+        "mean": 8.250460291546435,
+        "n": 20,
+        "min": -34.95113063000703,
+        "neg": 0.3
+      },
+      "lst_trust_min__huberR_adaptivegate": {
+        "mean": 9.828598588165102,
+        "n": 20,
+        "min": -21.941859643711226,
+        "neg": 0.15
+      },
+      "lst_trust_min__plain_adaptivegate": {
+        "mean": 9.828594810360203,
+        "n": 20,
+        "min": -21.941935199809226,
+        "neg": 0.15
+      },
+      "lst_trust_min__plain_fixedgate": {
+        "mean": 9.441476205025422,
+        "n": 20,
+        "min": -20.599827652020643,
+        "neg": 0.3
+      },
+      "static_position": {
+        "mean": 0.0,
+        "n": 20,
+        "min": 0.0,
+        "neg": 0.0
+      }
+    },
+    "mixed_rot2": {
+      "lst_trust_min__adaptiveR_adaptivegate": {
+        "mean": 63.74533571309655,
+        "n": 20,
+        "min": 8.825223306358755,
+        "neg": 0.0
+      },
+      "lst_trust_min__adaptiveR_fixedgate": {
+        "mean": 64.36921106707459,
+        "n": 20,
+        "min": 9.867690811256292,
+        "neg": 0.0
+      },
+      "lst_trust_min__huberR_adaptivegate": {
+        "mean": 62.748582743863516,
+        "n": 20,
+        "min": 9.698909148086955,
+        "neg": 0.0
+      },
+      "lst_trust_min__plain_adaptivegate": {
+        "mean": 59.63253372923706,
+        "n": 20,
+        "min": -0.9299820175656892,
+        "neg": 0.05
+      },
+      "lst_trust_min__plain_fixedgate": {
+        "mean": 60.7391711654948,
+        "n": 20,
+        "min": 0.594080379527695,
+        "neg": 0.0
+      },
+      "static_position": {
+        "mean": 0.0,
+        "n": 20,
+        "min": 0.0,
+        "neg": 0.0
+      }
+    }
+  },
+  "overall_mean": {
+    "lst_trust_min__adaptiveR_adaptivegate": 50.257826604191216,
+    "lst_trust_min__adaptiveR_fixedgate": 50.11038109682463,
+    "lst_trust_min__huberR_adaptivegate": 50.20897030184977,
+    "lst_trust_min__plain_adaptivegate": 49.32138236278493,
+    "lst_trust_min__plain_fixedgate": 49.43230399124709,
+    "static_position": 0.0
+  }
+}

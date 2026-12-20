@@ -1,0 +1,8 @@
+# Core numerical dependency (all simulations and summaries)
+numpy>=1.24
+
+# Optional: PNG plotting helper in src/plotting.py
+Pillow>=9.0
+
+# Optional: LMI / SDP scripts in src/lmi_*.py (also pulls an SDP-capable solver)
+cvxpy>=1.4

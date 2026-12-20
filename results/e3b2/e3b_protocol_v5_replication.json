@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-18",
+  "name": "E3b2 protocol v5 - exact replication of v4 on a fresh seed block",
+  "status": "WRITTEN BEFORE running the replication",
+  "purpose": "address the selection-bias concern: repeat the v4 confirm unchanged on a brand-new seed block",
+  "identity_to_v4": "same scenarios, same candidate (lst_trust_min), same gates, same estimators, same comparison policies - nothing changed",
+  "scenarios": ["calib_drift_rot", "outlier_c0_rot", "burst_loss_C0_rot", "mixed_rot2"],
+  "budgets": [0.25, 0.50, 0.75, 1.00],
+  "dev_seeds": "42-61",
+  "previous_confirm_seeds": "3001-3040 (v4)",
+  "replication_seeds": "4001-4040 (previously unused)",
+  "primary_candidate": "lst_trust_min (d2 adaptive gate all sources sym + channel health + local-state pairwise disagreement min trust)",
+  "primary_metric": "paired per-seed % improvement of fault-segment position RMSE vs static_position, bootstrap 95% CI",
+  "gate": {"improvement_pct_min": 8.0, "bootstrap_ci_lower_gt": 0.0, "nominal_improvement_pct_min": -5.0},
+  "multiplicity": "Holm over the 16 scenario x budget primary cells",
+  "secondary": ["vs per-scenario best static (mean-RMSE ratio bootstrap 95% CI)", "d2_adapt_robust_pos comparator"],
+  "notes": [
+    "No change to the method/hyperparameters; this is a pure replication.",
+    "Report the result regardless of outcome."
+  ]
+}

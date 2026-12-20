@@ -1,0 +1,14 @@
+{
+  "mixed": {
+    "static_position": 282.05879032384496,
+    "d2_adapt_pos": 245.7530796909511,
+    "d2_adapt_trust_pos": 198.63527574673247,
+    "trust_imp": 29.576640558278655
+  },
+  "calib_drift": {
+    "static_position": 231.5990884818723,
+    "d2_adapt_pos": 211.58863091476815,
+    "d2_adapt_trust_pos": 212.03794597280162,
+    "trust_imp": 8.446122408034329
+  }
+}

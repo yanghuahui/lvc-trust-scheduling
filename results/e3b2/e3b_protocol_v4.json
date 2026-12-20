@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-18",
+  "name": "E3b2 protocol v4 - rotated-fault benchmark + local-state disagreement trust",
+  "status": "WRITTEN BEFORE running the confirm on seeds 3001-3040",
+  "benchmark": "B-direction rotated-fault benchmark (no permanently clean source)",
+  "scenarios": ["calib_drift_rot", "outlier_c0_rot", "burst_loss_C0_rot", "mixed_rot2"],
+  "budgets": [0.25, 0.50, 0.75, 1.00],
+  "dev_seeds": "42-61",
+  "confirm_seeds": "3001-3040 (previously unused)",
+  "primary_candidate": "lst_trust_min: d2 adaptive gate (all sources, sym) + channel health + local-state pairwise-disagreement trust",
+  "statistic": "u_i(k) = min_j m_ij(k), m_ij = (x_i-x_j)^T (P_i+P_j)^{-1} (x_i-x_j) between per-source 20Hz local EKF states; T_i=1/(1+u_i/chi2_6(0.99))",
+  "primary_metric": "paired per-seed % improvement of fault-segment position RMSE vs static_position, bootstrap 95% CI",
+  "gate": {"improvement_pct_min": 8.0, "bootstrap_ci_lower_gt": 0.0, "nominal_improvement_pct_min": -5.0},
+  "multiplicity": "Holm over the 16 scenario x budget primary cells",
+  "secondary": [
+    "vs per-scenario best static (min mean fault RMSE among static_position/static_L0/static_V0/static_C0), mean-RMSE ratio bootstrap 95% CI",
+    "d2_adapt_robust_pos as previous-best causal comparator"
+  ],
+  "notes": [
+    "Dev screening (seeds 42-61) gave 15/16 full-gate PASS vs static_position; mean-ratio CI>0 vs best static in 16/16.",
+    "No prior confirm block is reused for this candidate; 1001-1040 (E1) and 2001-2040 (E3a/E3b old benchmark) are not reused.",
+    "Result of the confirm will be reported regardless of outcome."
+  ]
+}
